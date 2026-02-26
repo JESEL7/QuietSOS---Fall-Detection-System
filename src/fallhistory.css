@@ -1,0 +1,84 @@
+.fh-section {
+  margin-top: 40px;
+  padding: 30px;
+  background: radial-gradient(120% 180% at 30% 20%, #00000059, #00000014 40%, #ffffff05 70%), linear-gradient(135deg, #0000002e, #ffffff0a);
+    backdrop-filter: blur(28px) saturate(190%);
+    -webkit-backdrop-filter: blur(28px) saturate(190%);
+    border: 1px solid rgba(255, 255, 255, .28);
+    box-shadow: 0 20px 40px #00000059, inset 0 1px 1px #ffffff73, inset 0 -6px 12px #ffffff14;
+  border-radius: 14px;
+  margin-bottom: 40px;
+}
+
+.fh-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.fh-table-wrapper {
+  overflow-x: auto;
+}
+
+.fh-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.fh-table thead th {
+  text-align: left;
+  padding: 14px;
+  color: white;
+  font-weight: 500;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.fh-table tbody td {
+  padding: 8px;
+  border-bottom: 1px solid #f0f0f0;
+  color: white;
+}
+
+.mono {
+  font-family: monospace;
+  font-size: 0.9rem;
+}
+
+.fh-status {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.fh-status.active {
+  background: #ff3b3b;
+  color: white;
+}
+
+.fh-status.resolved {
+  background: #f1f1f1;
+  color: #333;
+}
+
+.fh-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.fh-actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.table-row{
+  border-bottom: 1px solid #f0f0f0;
+}
+
+

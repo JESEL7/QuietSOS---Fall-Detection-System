@@ -1,0 +1,138 @@
+/* playback.css */
+
+.playback-section {
+  padding: 40px 0;
+}
+
+.playback-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-left: 4px;
+  color: white;
+}
+
+.playback-container {
+  background: radial-gradient(120% 180% at 30% 20%, #00000059, #00000014 40%, #ffffff05 70%), linear-gradient(135deg, #0000002e, #ffffff0a);
+    backdrop-filter: blur(28px) saturate(190%);
+    -webkit-backdrop-filter: blur(28px) saturate(190%);
+    border: 1px solid rgba(255, 255, 255, .28);
+    box-shadow: 0 20px 40px #00000059, inset 0 1px 1px #ffffff73, inset 0 -6px 12px #ffffff14;
+  border-radius: 18px;
+  padding: 20px;
+  display: grid;
+  gap: 24px;
+  padding-bottom: 0px;
+  margin-top: -35px;
+}
+
+/* VIDEO SIDE */
+.playback-video-wrapper {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.playback-video {
+  width: 100%;
+  height: 410px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+/* DETAILS SIDE */
+.playback-details {
+  padding: 10px;
+}
+
+.playback-details h3 {
+  margin-bottom: 16px;
+  font-size: 1.2rem;
+  color: white;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  font-size: 0.95rem;
+  color: white;
+}
+
+.detail-value {
+  font-weight: 500;
+  color: white;
+}
+
+.highlight {
+  color: #0b57d0;
+}
+
+.status-badge {
+  padding: 3px 10px;
+  border-radius: 30px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.status-badge.active {
+  background-color: #ffebee;
+  color: #d32f2f;
+}
+
+.divider {
+  margin: 16px 0;
+  border: none;
+  border-top: 1px solid #e5e5e5;
+}
+
+.detail-section {
+  margin-bottom: 16px;
+}
+
+.detail-heading {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: white;
+}
+
+.location-text {
+  color: white;
+  margin-top: 4px;
+  font-size: 0.9rem;
+}
+
+/* Confidence */
+.confidence-bar {
+  width: 100%;
+  height: 7px;
+  background: #ddd;
+  border-radius: 6px;
+  margin-top: 8px;
+  position: relative;
+}
+
+.confidence-fill {
+  height: 100%;
+  background: white;
+  border-radius: 6px;
+}
+
+.confidence-value {
+  margin-top: 6px;
+  display: block;
+  font-size: 0.9rem;
+  color: white;
+  font-weight: 600;
+  text-align: right;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .playback-container {
+    grid-template-columns: 1fr;
+  }
+
+  .playback-video {
+    height: 260px;
+  }
+}
