@@ -4,8 +4,8 @@ import "./realtime.css";
 
 const RealtimeAlerts = () => {
   // Mobile IP webcam MJPEG endpoint
-  const mobileStreamUrl = "http://172.30.2.153:8080/video";
-  const mobileStreamUrl2 = "http://192.168.1.3:8080/video";
+  const mobileStreamUrl = import.meta.env.VITE_MOBILE_STREAM_URL;
+  const mobileStreamUrl2 = import.meta.env.VITE_MOBILE_STREAM_URL2;
   
   // --- added: refs for each camera media ---
   const cam1Ref = useRef(null);
